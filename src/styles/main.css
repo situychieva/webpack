@@ -1,0 +1,68 @@
+:root {
+  --color-bg:      #0f0f13;
+  --color-surface: #1a1a24;
+  --color-accent:  #6c63ff;
+  --color-accent2: #ff6584;
+  --color-text:    #e8e8f0;
+  --color-muted:   #888899;
+
+  --font-display: 'Courier New', monospace;
+  --font-body:    Georgia, serif;
+
+  --radius:     8px;
+  --transition: 0.2s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 2rem;
+}
+
+.output {
+  min-height: 1.5rem;
+  font-family: var(--font-display);
+  color: var(--color-accent2);
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.btn:hover {
+  background: #574fd6;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
